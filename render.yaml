@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: merkle-vault
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: ATTEST_KEY
+        value: 847a04f3ce056851102d963095a8a6d2a2965ea7314f98739f9307d3299f4c18
